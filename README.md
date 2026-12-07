@@ -1,3 +1,4 @@
+# Shared workspace for people and AI agents: a task template
 # Task template for people and AI agents
 
 A short Markdown template for work shared between people and AI coding agents. Works in GitHub Issues, GitLab, Linear or a plain file.
