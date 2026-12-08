@@ -1,5 +1,4 @@
 # Shared workspace for people and AI agents: a task template
-# Task template for people and AI agents
 
 A short Markdown template for work shared between people and AI coding agents. Works in GitHub Issues, GitLab, Linear or a plain file.
 
@@ -39,6 +38,3 @@ Access: branch only, no deploy
 
 [`examples/stash-trap.sh`](examples/stash-trap.sh) shows how one worktree can pop another worktree's stash. Run it with `bash examples/stash-trap.sh`. It works in a new temporary folder.
 
-## About
-
-Maintained by someone who works on content for [Sharkly](https://sharkly.ai). The template does not need Sharkly. Drafted with AI help.
